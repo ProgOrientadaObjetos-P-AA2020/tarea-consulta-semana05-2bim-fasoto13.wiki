@@ -29,4 +29,18 @@ Es una clase Java que contendrá un conjunto de **Test methods**
 Son métodos que implementan pruebas unitarias o de integración, aunque podrían ser test de sistema.
 Deben indicarse con la anotación **@Test**.
 Tienen que ser **públicos** y **no devolver parámetros**
-* 
+* Asserts
+Para realizar **validaciones** en nuestros métodos de prueba, utilizamos las condiciones de aceptación.
+![](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-fasoto13/master/Annotation%202020-07-06%20174335.jpg)
+* Future Methods
+@BeforeClass
+@Before
+@After
+@AfterClass
+
+Bibliografía:
+
+1. JUnit. (s. f.). Recuperado 6 de julio de 2020, de https://prezi.com/ek8-217i1fko/junit/?frame=835a40ed01515bef000b59a306451a8ab59d67c4
+2. ¿Qué son las pruebas unitarias y cómo llevar una a cabo? (s. f.). Recuperado 6 de julio de 2020, de https://www.yeeply.com/blog/que-son-pruebas-unitarias/
+3. Ejemplo sencillo con JUnit. (s. f.). Recuperado 6 de julio de 2020, de http://www.chuidiang.org/java/herramientas/test-automaticos/ejemplo-junit.php
+4. JUnit – Project Information. (s. f.). Recuperado 6 de julio de 2020, de https://junit.org/junit4/project-info.html
